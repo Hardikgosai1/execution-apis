@@ -37,7 +37,7 @@
     "@docusaurus/tsconfig": "3.7.0",
     "@docusaurus/types": "3.7.0",
     "@graphql-inspector/core": "~3.3.0",
-    "@open-rpc/generator": "1.18.6",
+    "@open-rpc/generator": "1.22.3",
     "@open-rpc/schema-utils-js": "1.15.0",
     "gh-pages": "~4.0.0",
     "graphql": "~16.3.0",
